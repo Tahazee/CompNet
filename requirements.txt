@@ -1,4 +1,4 @@
 # The lab programs (src/*.py, tests/) use only the Python standard library.
 # These are needed ONLY to regenerate the PDF report and screenshots:
-reportlab>=4.0
-Pillow>=10.0
+reportlab>=4.0,<5
+Pillow>=10.0,<13
