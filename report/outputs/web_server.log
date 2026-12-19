@@ -1,0 +1,9 @@
+[17:10:31] Listening on http://127.0.0.1:6789/  (serving /home/ubuntu/homework/src/www)
+[17:10:31] Press Ctrl+C to stop.
+
+[17:10:32] 127.0.0.1:59880  ->  'GET / HTTP/1.1'
+[17:10:32] 127.0.0.1:59880  <-  200 OK  index.html (2008 bytes)
+[17:10:32] 127.0.0.1:59882  ->  'GET /hello.html HTTP/1.1'
+[17:10:32] 127.0.0.1:59882  <-  200 OK  hello.html (658 bytes)
+[17:10:32] 127.0.0.1:59894  ->  'GET /missing.html HTTP/1.1'
+[17:10:32] 127.0.0.1:59894  <-  404 Not Found (/missing.html)

@@ -1,0 +1,14 @@
+[17:10:31.417] UDP server listening on 127.0.0.1:12000  (loss probability = 30%)
+[17:10:31.417] Random seed = 9 (reproducible run)
+[17:10:31.417] Press Ctrl+C to stop.
+
+[17:10:32.935] Received #1: 'Ping sequence: 1 time: 1797700232.935620' from ('127.0.0.1', 35455)  ->  replied (roll=0.463)
+[17:10:33.037] Received #2: 'Ping sequence: 2 time: 1797700233.036784' from ('127.0.0.1', 35455)  ->  replied (roll=0.373)
+[17:10:33.139] Received #3: 'Ping sequence: 3 time: 1797700233.137908' from ('127.0.0.1', 35455)  ->  DROPPED (simulated loss, roll=0.139)
+[17:10:34.140] Received #4: 'Ping sequence: 4 time: 1797700234.140033' from ('127.0.0.1', 35455)  ->  replied (roll=0.867)
+[17:10:34.240] Received #5: 'Ping sequence: 5 time: 1797700234.240360' from ('127.0.0.1', 35455)  ->  DROPPED (simulated loss, roll=0.006)
+[17:10:35.242] Received #6: 'Ping sequence: 6 time: 1797700235.241582' from ('127.0.0.1', 35455)  ->  replied (roll=0.503)
+[17:10:35.343] Received #7: 'Ping sequence: 7 time: 1797700235.342646' from ('127.0.0.1', 35455)  ->  replied (roll=0.898)
+[17:10:35.443] Received #8: 'Ping sequence: 8 time: 1797700235.443220' from ('127.0.0.1', 35455)  ->  DROPPED (simulated loss, roll=0.081)
+[17:10:36.445] Received #9: 'Ping sequence: 9 time: 1797700236.444676' from ('127.0.0.1', 35455)  ->  replied (roll=0.554)
+[17:10:36.546] Received #10: 'Ping sequence: 10 time: 1797700236.546127' from ('127.0.0.1', 35455)  ->  replied (roll=0.617)

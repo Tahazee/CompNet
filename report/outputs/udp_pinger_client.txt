@@ -1,0 +1,17 @@
+Pinging 127.0.0.1:12000 with 10 bytes of data (timeout = 1.0 s):
+
+Reply from 127.0.0.1:12000: seq=1  time=0.835 ms  data='PING SEQUENCE: 1 TIME: 1797700232.935620'
+Reply from 127.0.0.1:12000: seq=2  time=0.360 ms  data='PING SEQUENCE: 2 TIME: 1797700233.036784'
+Request timed out  (seq=3)  -- no reply within 1.0 s
+Reply from 127.0.0.1:12000: seq=4  time=0.204 ms  data='PING SEQUENCE: 4 TIME: 1797700234.140033'
+Request timed out  (seq=5)  -- no reply within 1.0 s
+Reply from 127.0.0.1:12000: seq=6  time=0.812 ms  data='PING SEQUENCE: 6 TIME: 1797700235.241582'
+Reply from 127.0.0.1:12000: seq=7  time=0.409 ms  data='PING SEQUENCE: 7 TIME: 1797700235.342646'
+Request timed out  (seq=8)  -- no reply within 1.0 s
+Reply from 127.0.0.1:12000: seq=9  time=1.277 ms  data='PING SEQUENCE: 9 TIME: 1797700236.444676'
+Reply from 127.0.0.1:12000: seq=10  time=0.340 ms  data='PING SEQUENCE: 10 TIME: 1797700236.546127'
+
+--- Ping statistics ---
+Packets: sent = 10, received = 7, lost = 3 (30.0% loss)
+RTT:  min = 0.204 ms,  avg = 0.605 ms,  max = 1.277 ms
+Average RTT = 0.605 ms  over 7 replies
